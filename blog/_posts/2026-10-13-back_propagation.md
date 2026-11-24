@@ -66,7 +66,7 @@ Neural networks use loss functions (also called cost functions) to measure how w
 
 The illustration and accompanying walk through are elementary but very useful. The authors note that their illustration is for a single parameter model; real models have thousands, millions, and billions of parameters. "[I]t's impossible for the human mind to imagine a billion-dimensional space." Not with that attitude.  
 
-"[G]radient descent iteratively evaluates slopes to identify the adjustments to those parameters that correspond to the steepest reduction in cost." The authors describe backpropagation as "an ellegant application" of the calculus chain rule, which is the same rule that the Deep Learning book mentioned.
+"[G]radient descent iteratively evaluates slopes to identify the adjustments to those parameters that correspond to the steepest reduction in cost." The authors describe backpropagation as "an elegant application" of the calculus chain rule, which is the same rule that the Deep Learning book mentioned.
 
 > Whereas forward propagation carries information about the input x through successive layers of neurons to approximate y with \hat{y}, backpropagation carries information about the cost C *backwards* through the layers in reverse order and, with the overarching aim of reducing cost, adjusts neuron parameters throughout the network. 
 
