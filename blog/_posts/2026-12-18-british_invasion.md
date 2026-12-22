@@ -51,13 +51,15 @@ The langauge gap swings both ways. An American who's lived here eight years said
 
 My favorite slang is "sorted." In the States, we reserve that verb for pairing socks or organizing files, but in the Isles it's a catch-all term that means, "everything's taken care of." Second favorite term is proper. 
 
+**Public Service Announcement**: the one British word Americans in the UK should learn is paracetamol. It's their term for acetaminophen. 
+
 ### Food Scene
 
  When I wasn't speaking, I was eating. It's obvious to everyone that the US and the UK should exchange surplus restaurants. The US will export 500 Mexican restaurants, and in return the UK will ship over 500 Kebab and Indian restaurants. The British understanding of Mexican cuisine is deeply flawed. My friend bought a taco meal kit from the grocery store and the seasoning pack was "barbecue flavor." Their Mexican flavors are devoid of cumin.  
 
 Eating in the UK is a bit like living in a nursery rhyme in that the grocery store sells porridge and mince pies and currants. These are foods that I read about as a kid but never saw. Like the language barrier, the cuisine feels like an alternate universe where one little change a hundred years ago cascaded into something both vaguely familiar yet a bit off. 
 
-Don't believe the slander that British cuisine is not good. My last day before leaving, I had "cottage pie" (American: shepherd's pie). It was outstanding. As with most things, the cuisine is good when done right. 
+Don't believe the slander that British cuisine is not good. My last day before leaving, I had "cottage pie" (American: shepherd's pie). It was outstanding. As with most cuisines, it's good when done right. 
 
 Sainsbury's sells "monkey nuts" (American: unshelled peanuts) and "chopped tomatoes" (diced tomatoes). The sugar is in the tea aisle, whereas in the States sugar is always in the the baking supplies aisle. Orange-flavored chocolate is a thing here (orange-flavored hot chocolate and orange-flavored Kit Kats).  They sell oxtail soup (which I had never heard of) and French onion soup (which I had never seen in can form). Their selection of crisps is concerning and impressive, and they put corn ("sweet corn") on sandwiches and pizza. They'd probably put corn in your taco if you asked.  
 
@@ -69,7 +71,7 @@ British television channels occassionally broadcast NFL on television, and a few
 
 Outside of sports folks are more aware of what's going on in the world at large than twenty years ago. For my research fellowship, I worked alongside Brits, Aussies, French, Indians, and Turks, South Koreans, Chinese. And they knew a surprising amoung about American culture, politics, insanities. Even in the States folks are more cognizant of other cultures. I mean I've been to more Diwali parties in the U.S. in the last five years than the previous forty. 
 
-Veterans' Day (Remembrance Day) is bigger in the UK than in the U.S., but Halloween is bigger in the U.S. Kids did go trick or treating with their families, and the university students did go out for parties. There is no Thanksgiving here, so the day after Halloween, Christmas takes over. The local television station (Sky 9 or something) played the movie Groundhog Day in December. I think Brits might consider that a Christmas movie (winter setting, personal redemption arc), but they have a point. 
+Veterans' Day (Remembrance Day) is bigger in the UK than in the U.S., but Halloween is bigger in the U.S. Kids did go trick or treating with their families, and the university students did go out for parties. There is no Thanksgiving here, so the day after Halloween, Christmas takes over. The local television station (Sky 9 or something) played the movie Groundhog Day in December. Brits might consider that a Christmas movie (winter setting, personal redemption arc), and they have a point. 
 
 ### Cantabrigian Era
 
@@ -81,7 +83,7 @@ The English complain about their rail system, but it's ways nicer than the US's.
 
 ### Small Corners
 
-I hate travelling but enjoy living abroad. To travel is to navigate congested public spaces while sleep deprived; it's about unexpected delays with unwelcome seatmates. Living abroad is much more fun; it's about discovering tweaks and oddities that you'd never learn about if you weren't physically here. 
+I hate travelling but love living abroad. To travel is to navigate congested public spaces while sleep deprived; it's about unexpected delays with unwelcome seatmates. Living abroad is much more fun; it's about discovering tweaks and oddities that you'd never learn about if you weren't physically there. 
 
 Petty geography is a hobby. A man ranted to me about Cambridge local politics. I have not heard of such toxic town-and-gown relations outside of Allston, Massachusetts. A Yorkshire friend confirmed to me that the stereotype of friendly Northeners vs rude Southerners was objectively true. Another friend kindly explained to me that Shoreditch was the Brooklyn of London. "It used to be s!#@hole, but now it's gentrifying. It still is a bit of a s!#@hole in some places." My Italian friend mocked the high sugar content of British desserts. "It's like a kilo of sugar."  
 
@@ -93,7 +95,7 @@ There [was a Wired article about Americans](https://www.wired.com/story/they-fle
 
 Look, if an American can't handle living in the UK, then the expat life ain't for them. They're not going to make it. The only foreign country easier for a Yank to emigrate to is Canada. 
 
-Things are always different, and you can complain about it or enjoy it. For me, the hardest part of living in the UK was resisting the constant urge to practice my British accent with others. That's a quick way to get a punch in the face The second most difficult thing was figuring out how to use the British microwave in my hotel. There were no words on any of the buttons, just symbols.    
+Things are always different, and you can complain about it or enjoy it. For me, the hardest part of living in the UK was resisting the constant urge to practice my British accent with others. That's a quick way to get a punch in the face. The second most difficult thing was figuring out how to use the British microwave in my hotel. There were no words on any of the buttons, just symbols.    
 
 In any event, living abroad is like navigating through London during a tube strike.  You need a bit more patience and resourcefulness, but you'll get through it. 
 
