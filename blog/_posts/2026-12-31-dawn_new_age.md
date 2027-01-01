@@ -106,7 +106,7 @@ Globalization, then in progress for over several hundred years, continued apace.
 
 The 19th century minted the coinage of new -isms -- liberalism, socialism, communism, nationalism, feminism, antisemitism -- that would become so prominent in decades later.
 
- ### Thousand-Year Stare
+### Thousand-Year Stare
 
 > It is sad that we should meet only thus at the ending. For the world is changing: I feel it in the water, I feel it in the earth, and I smell it in the air. I do not think we shall meet again.
 >   **J.R.R. Tolkien, The Return of the King**
