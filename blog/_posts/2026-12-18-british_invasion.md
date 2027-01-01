@@ -51,7 +51,7 @@ The langauge gap swings both ways. An American who's lived here eight years said
 
 My favorite slang is "sorted." In the States, we reserve that verb for pairing socks or organizing files, but in the Isles it's a catch-all term that means, "everything's taken care of." Second favorite term is proper. 
 
-**Public Service Announcement**: the one British word Americans in the UK should learn is paracetamol. It's their term for acetaminophen. 
+**Public Service Announcement**: the one British word Americans visiting the UK should learn is paracetamol. It's their term for acetaminophen. 
 
 ### Food Scene
 
@@ -73,7 +73,7 @@ Outside of sports folks are more aware of what's going on in the world at large 
 
 Veterans' Day (Remembrance Day) is bigger in the UK than in the U.S., but Halloween is bigger in the U.S. Kids did go trick or treating with their families, and the university students did go out for parties. There is no Thanksgiving here, so the day after Halloween, Christmas takes over. The local television station (Sky 9 or something) played the movie Groundhog Day in December. Brits might consider that a Christmas movie (winter setting, personal redemption arc), and they have a point. 
 
-### Cantabrigian Era
+### Cantabrigian Period
 
 Cambridge is a walker's / cyclist's dream. They have so many paths and lanes, and the drivers are astonishingly mindful. The other day two drivers -- both lanes of traffic -- halted for me to walk through the pedestrian crosswalk (the Brits call these "zebra crossings" and "skunk chutes"). What was amazing was that I had not yet even entered the walk, but was still six feet away striding in that direction. In the US, American drivers zoom through these while people are still in the middle of the street. 
 
@@ -85,18 +85,18 @@ The English complain about their rail system, but it's ways nicer than the US's.
 
 I hate travelling but love living abroad. To travel is to navigate congested public spaces while sleep deprived; it's about unexpected delays with unwelcome seatmates. Living abroad is much more fun; it's about discovering tweaks and oddities that you'd never learn about if you weren't physically there. 
 
-Petty geography is a hobby. A man ranted to me about Cambridge local politics. I have not heard of such toxic town-and-gown relations outside of Allston, Massachusetts. A Yorkshire friend confirmed to me that the stereotype of friendly Northeners vs rude Southerners was objectively true. Another friend kindly explained to me that Shoreditch was the Brooklyn of London. "It used to be s!#@hole, but now it's gentrifying. It still is a bit of a s!#@hole in some places." My Italian friend mocked the high sugar content of British desserts. "It's like a kilo of sugar."  
+Petty geography is a hobby. A man ranted to me about Cambridge local politics. I have not heard of such toxic town-and-gown relations outside of Allston, Massachusetts. A Yorkshire friend confirmed to me that the stereotype of friendly Northeners vs rude Southerners was objectively true. Another friend kindly explained to me that Shoreditch was the Brooklyn of London. "It used to be a s!#@hole, but now it's gentrifying. It still is a bit of a s!#@hole in some places." My Italian friend mocked the high sugar content of British desserts. "It's like a kilo of sugar."  
 
 Another friend said that she thought until recently that everyone pulled Christmas crackers during the holidays, and my Israeli friend thought that everyone knew the superstition that sitting at the corner of a table meant you wouldn't get married for seven years. She told me this as I was sitting at the table corner.  
 
 ### Oh My Days
 
-There [was a Wired article about Americans](https://www.wired.com/story/they-fled-trumps-america-now-they-regret-it/) roughing it in Western Europe. I can't speak to the personal experiences mentioned, but everyone was lovely to me. Even the grumpy bus driver waited for me to dig out my pass. He grumbled about it, but he still held up the bus. 
+There [was a Wired article about Americans](https://www.wired.com/story/they-fled-trumps-america-now-they-regret-it/) roughing it in Western Europe. I can't speak to the personal experiences mentioned, but everyone was lovely to me. Even the grumpy bus driver waited for me to dig out my bus pass. He grumbled about it ("get on with it"), but he still held up the bus. 
 
-Look, if an American can't handle living in the UK, then the expat life ain't for them. They're not going to make it. The only foreign country easier for a Yank to emigrate to is Canada. 
+Look, if an American can't handle living in the UK, then the expat life ain't for them. They're not gonna make it. The only foreign country easier for a Yank to emigrate to is Canada. 
 
 Things are always different, and you can complain about it or enjoy it. For me, the hardest part of living in the UK was resisting the constant urge to practice my British accent with others. That's a quick way to get a punch in the face. The second most difficult thing was figuring out how to use the British microwave in my hotel. There were no words on any of the buttons, just symbols.    
 
-In any event, living abroad is like navigating through London during a tube strike.  You need a bit more patience and resourcefulness, but you'll get through it. 
+In any event, living abroad is like travelling through London during a tube strike.  You need a bit more patience and resourcefulness, but you can do it. 
 
 And that's England, sorted. 
