@@ -61,7 +61,7 @@ The Renaissance was a rebirth in that Europeans rediscovered the texts of the Gr
 ### The Enlightenment: The Pursuit of Happiness, 1680-1790
 
 > And he changeth the times and the seasons: he removeth kings, and setteth up kings: he giveth wisdom unto the wise, and knowledge to them that know understanding
-> Daniel 2:21
+> **Daniel 2:21**
 
 [The Enlightenment: The Pursuit of Happiness, 1680-1790](https://www.harpercollins.com/products/the-enlightenment-ritchie-robertson?variant=41000288976930) by Richtie Robertson.
 
@@ -109,7 +109,7 @@ The 19th century minted the coinage of new -isms -- liberalism, socialism, commu
  ### Thousand-Year Stare
 
 > It is sad that we should meet only thus at the ending. For the world is changing: I feel it in the water, I feel it in the earth, and I smell it in the air. I do not think we shall meet again.
->   J.R.R. Tolkien, The Return of the King
+>   **J.R.R. Tolkien, The Return of the King**
 
 Reading the three books leaves one with a thousand-year stare. Monumental events appear miniscule when zoomed out. Reading these three books together leaves one feeling like Treebeard, the speaker of the Tolkien quote above who was "the oldest living thing that still walks beneath the Sun upon this Middle-earth." 
 
